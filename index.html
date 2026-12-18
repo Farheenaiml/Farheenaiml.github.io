@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farheen Patel – AI & ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Farheen Patel, an AI and machine learning engineering student. Shows her internships, hackathon-winning projects in LLMs, RAG, GraphRAG and computer vision, skills, and contact links. Looks like a clean developer portfolio with an interactive knowledge-graph hero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1F8;--surface:#FFFFFF;--ink:#1B1637;--muted:#5A5575;--line:#D9D4E8;--violet:#5B3FD9;--rose:#D63A73;--mint:#13806F;
+--hd:"Bricolage Grotesque","Trebuchet MS",sans-serif;--bd:"Figtree","Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141026;--surface:#1D1838;--ink:#EEEBFA;--muted:#A8A2C6;--line:#342E58;--violet:#9C86FF;--rose:#FF7AA8;--mint:#4FD1BA}}
+:root[data-theme="dark"]{--bg:#141026;--surface:#1D1838;--ink:#EEEBFA;--muted:#A8A2C6;--line:#342E58;--violet:#9C86FF;--rose:#FF7AA8;--mint:#4FD1BA}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--bd)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--violet);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;gap:24px;justify-content:flex-end;padding:22px 0;font-weight:500;font-size:15px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;padding:24px 0 72px}
+h1{font:800 clamp(44px,7vw,84px)/0.98 var(--hd);letter-spacing:-0.03em;margin:0 0 20px}
+.lede{font-size:20px;color:var(--muted);max-width:30em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}.btn:hover{background:var(--violet);border-color:var(--violet);color:#fff}
+svg.graph{width:100%;height:auto;overflow:visible}
+.edge{stroke:var(--line);stroke-width:2;transition:stroke .2s}
+.node circle{fill:var(--surface);stroke:var(--violet);stroke-width:2.5;transition:fill .2s}
+.node text{font:600 13px var(--bd);fill:var(--ink);text-anchor:middle;pointer-events:none}
+.node{cursor:pointer}.node:hover circle,.node:focus circle{fill:var(--violet)}.node:hover text,.node:focus text{fill:#fff}
+.node.c circle{fill:var(--rose);stroke:var(--rose)}.node.c text{fill:#fff}
+svg.graph:has(.node:hover) .edge,svg.graph:has(.node:focus) .edge{stroke:var(--violet)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(28px,4vw,40px)/1.1 var(--hd);letter-spacing:-0.02em;margin:0 0 32px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{margin:0 0 16px;max-width:34em}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-content:start}
+.facts b{display:block;font:800 40px/1 var(--hd);color:var(--violet)}
+.facts span{color:var(--muted);font-size:15px}
+.tl{border-left:3px solid var(--violet);padding-left:28px;margin-left:6px}
+.job{margin-bottom:40px;position:relative}
+.job::before{content:"";position:absolute;left:-39px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--rose)}
+.job h3{font:700 22px/1.3 var(--hd);margin:0}
+.when{color:var(--muted);font-size:15px;margin:2px 0 10px}
+.job ul,.proj ul{margin:0;padding-left:20px}.job li,.proj li{margin-bottom:6px;max-width:46em}
+.proj{display:grid;grid-template-columns:260px 1fr;gap:12px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj h3{font:700 24px/1.2 var(--hd);margin:0 0 6px}
+.proj .sub{color:var(--muted);font-size:15px;margin:0 0 12px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{font-size:13px;font-weight:500;padding:3px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.win{display:inline-block;margin-bottom:10px;font-weight:600;font-size:14px;color:var(--mint)}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 48px}
+.skills h3{font:700 18px var(--hd);margin:0 0 6px;color:var(--violet)}
+.skills p{margin:0;color:var(--muted)}
+.awards{list-style:none;padding:0;margin:0}
+.awards li{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.awards b{font-family:var(--hd);color:var(--rose)}
+.contact{font:700 clamp(26px,4.5vw,48px)/1.15 var(--hd);letter-spacing:-0.02em}
+.contact a{text-decoration-color:var(--rose);text-decoration-thickness:3px;text-underline-offset:6px}
+.links{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px;font-weight:600}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px}
+@media (max-width:760px){.hero,.about,.proj,.skills{grid-template-columns:1fr}.awards li{grid-template-columns:1fr;gap:2px}nav{justify-content:flex-start}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#awards">Awards</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<div>
+<h1>Farheen Patel</h1>
+<p class="lede">I build full-stack AI products: LLM apps, agents, retrieval systems and computer vision. Final-year B.Tech student in AI & Machine Learning, based in Mumbai.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="mailto:farheenparvej22@gmail.com">Email me</a></div>
+</div>
+<svg class="graph" viewBox="0 0 420 380" role="img" aria-label="Knowledge graph linking Farheen to LLMs, agents, RAG, GraphRAG and computer vision">
+<g class="edges">
+<line class="edge" x1="210" y1="190" x2="90" y2="70"/><line class="edge" x1="210" y1="190" x2="330" y2="60"/>
+<line class="edge" x1="210" y1="190" x2="370" y2="200"/><line class="edge" x1="210" y1="190" x2="320" y2="325"/>
+<line class="edge" x1="210" y1="190" x2="85" y2="320"/><line class="edge" x1="210" y1="190" x2="45" y2="190"/>
+<line class="edge" x1="330" y1="60" x2="370" y2="200"/><line class="edge" x1="370" y1="200" x2="320" y2="325"/><line class="edge" x1="90" y1="70" x2="45" y2="190"/>
+</g>
+<g class="node c" tabindex="0"><circle cx="210" cy="190" r="46"/><text x="210" y="195">Farheen</text></g>
+<g class="node" tabindex="0"><circle cx="90" cy="70" r="38"/><text x="90" y="75">LLMs</text></g>
+<g class="node" tabindex="0"><circle cx="330" cy="60" r="38"/><text x="330" y="65">Agents</text></g>
+<g class="node" tabindex="0"><circle cx="370" cy="200" r="34"/><text x="370" y="205">RAG</text></g>
+<g class="node" tabindex="0"><circle cx="320" cy="325" r="42"/><text x="320" y="330">GraphRAG</text></g>
+<g class="node" tabindex="0"><circle cx="85" cy="320" r="40"/><text x="85" y="325">Vision</text></g>
+<g class="node" tabindex="0"><circle cx="45" cy="190" r="32"/><text x="45" y="195">React</text></g>
+</svg>
+</header>
+
+<section id="about"><h2>About</h2>
+<div class="about">
+<div>
+<p>I’m an AI & ML undergraduate at SIES Graduate School of Technology with over a year of internship experience shipping products in Python, FastAPI, React and TypeScript.</p>
+<p>My work spans LLMs, agentic AI, RAG and GraphRAG, and computer vision. I take ownership of a problem from the model through to the interface, and I enjoy learning new domains quickly.</p>
+</div>
+<div class="facts">
+<div><b>9.34</b><span>CGPA out of 10</span></div>
+<div><b>1+ yr</b><span>AI internships</span></div>
+<div><b>1st</b><span>RocketRide Buildathon 2026</span></div>
+<div><b>4</b><span>AI projects shipped</span></div>
+</div>
+</div>
+</section>
+
+<section id="experience"><h2>Experience</h2>
+<div class="tl">
+<div class="job"><h3>AI / LLM Intern, Automachina Pvt. Ltd.</h3><p class="when">Jan 2026 – Jul 2026</p>
+<ul><li>Built a Multi-LLM Workspace (React, TypeScript, FastAPI, LiteLLM) that runs prompts concurrently across Gemini and Groq.</li>
+<li>Added Persona Studio, document upload, web search, code comparison, context-aware routing and multi-agent workflows.</li>
+<li>Developed WebSocket streaming with conversation history and sessions, plus dashboards for token usage, latency and API cost.</li></ul></div>
+<div class="job"><h3>Machine Learning Intern, Automachina Pvt. Ltd.</h3><p class="when">Jun 2025 – Nov 2025</p>
+<ul><li>Developed a deep learning pipeline that reconstructs 3D human body measurements from 2D images.</li>
+<li>Contributed to a Virtual Try-On product, mapping garments onto reconstructed 3D bodies with Python and OpenCV.</li>
+<li>Curated and preprocessed training data, improving quality, inference speed and prediction accuracy.</li></ul></div>
+</div>
+</section>
+
+<section id="projects"><h2>Projects</h2>
+<article class="proj"><div><h3>BidFactory</h3><p class="sub">AI-powered RFP and tender response platform</p><span class="win">1st Prize, RocketRide Buildathon 2026</span>
+<div class="tags"><span>FastAPI</span><span>React</span><span>ChromaDB</span></div></div>
+<ul><li>Extracts and structures individual requirements from large RFP documents with an AI pipeline.</li><li>Hybrid semantic and lexical search retrieves evidence, with compliance checks, evidence mapping and human-review workflows.</li></ul></article>
+
+<article class="proj"><div><h3>HireFlow</h3><p class="sub">Evidence-driven candidate intelligence agent</p>
+<div class="tags"><span>n8n</span><span>Groq</span><span>FastAPI</span><span>React</span></div></div>
+<ul><li>Maps job requirements to verifiable resume evidence, finds gaps and writes candidate-specific interview questions.</li><li>Screening, Event Routing and Error Handling agents run a Claim → Evidence → Challenge → Validate → Recruiter Review pipeline with audit trails.</li><li>Uses Groq GPT-OSS 120B with protected-attribute guardrails; deployed on Render and n8n Cloud.</li></ul></article>
+
+<article class="proj"><div><h3>LINEAGE</h3><p class="sub">Digital evidence investigation platform</p>
+<div class="tags"><span>Neo4j</span><span>Graph RAG</span><span>Three.js</span></div></div>
+<ul><li>Traces manipulated media through detection, digital fingerprinting, source correlation and evidence preservation.</li><li>Explainable forensics: deepfake detection, perceptual hashing, face embeddings, facial heatmaps and a Three.js map of how media spreads.</li><li>A Neo4j knowledge graph with Graph RAG links media, sources, accounts, platforms and locations into evidence-grounded reports.</li></ul></article>
+
+<article class="proj"><div><h3>Iris Insight</h3><p class="sub">GraphRAG benchmarking framework</p>
+<div class="tags"><span>Python</span><span>NetworkX</span><span>GraphRAG</span></div></div>
+<ul><li>Benchmarks plain LLM, RAG and GraphRAG on token usage, latency and retrieval quality across several datasets.</li><li>Builds knowledge graphs with NetworkX to improve semantic retrieval and relationship mapping.</li></ul></article>
+</section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="skills">
+<div><h3>Languages</h3><p>Python, JavaScript, TypeScript, SQL, C</p></div>
+<div><h3>AI / ML</h3><p>LLMs, Agentic AI, RAG and GraphRAG, LoRA/QLoRA/PEFT fine-tuning, Deep Learning, NLP, Computer Vision</p></div>
+<div><h3>Frameworks and tools</h3><p>FastAPI, React, Node.js, LangChain, LangGraph, LiteLLM, TensorFlow, PyTorch, OpenCV, Hugging Face, n8n</p></div>
+<div><h3>Data and infrastructure</h3><p>ChromaDB, PostgreSQL + pgvector, Neo4j, NetworkX, Pandas, NumPy, Git/GitHub, Postman, Docker basics</p></div>
+<div><h3>APIs</h3><p>Gemini, Groq, OpenAI, GitHub REST and GraphQL</p></div>
+<div><h3>CS core</h3><p>Data structures and algorithms, OOP</p></div>
+</div>
+</section>
+
+<section id="awards"><h2>Awards and leadership</h2>
+<ul class="awards">
+<li><b>1st Prize</b><span>RocketRide Buildathon, Mumbai 2026 (Devnovate × HackWithIndia), Team HackHer, $500 prize</span></li>
+<li><b>Best Women in Tech</b><span>Excellence Award, HackCelestial 3.0, Tech Alegria 2026, Pillai University</span></li>
+<li><b>Finalist</b><span>Kurukshetra Hackathon, MIT Pune (Top 17, AI/ML category)</span></li>
+<li><b>Runner-up</b><span>Vision Hackathon, SIES GST; 2nd rank at Cognition’24 and Cognition’25 project competitions</span></li>
+<li><b>Leadership</b><span>Event Head, IEEE Students Forum (Squabble); Data Science & ML Coordinator, GDG on Campus</span></li>
+</ul>
+</section>
+
+<section id="contact"><h2>Contact</h2>
+<p class="contact">Have an AI project in mind? <a href="mailto:farheenparvej22@gmail.com">farheenparvej22@gmail.com</a></p>
+<div class="links"><a href="https://linkedin.com/in/farheen-patel-897b78318">LinkedIn</a><a href="https://github.com/Farheenaiml">GitHub</a></div>
+</section>
+<footer>© 2026 Farheen Patel · Mumbai, India</footer>
+</div>
+</body>
+</html>
